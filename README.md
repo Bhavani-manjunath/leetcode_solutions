@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0047-permutations-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0047-permutations-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0047-permutations-ii) |
 ## Linked List
 |  |
 | ------- |
