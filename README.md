@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 | [0087-scramble-string](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0093-restore-ip-addresses) |
 ## Trie
 |  |
 | ------- |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0093-restore-ip-addresses) |
 ## Linked List
 |  |
 | ------- |
