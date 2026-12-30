@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0078-subsets) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Greedy
 |  |
 | ------- |
