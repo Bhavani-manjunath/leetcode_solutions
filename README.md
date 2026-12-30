@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0089-gray-code) |
 ## Linked List
 |  |
 | ------- |
@@ -233,12 +234,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0089-gray-code) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0089-gray-code) |
 ## Sliding Window
 |  |
 | ------- |
