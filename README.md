@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0189-rotate-array) |
 ## Greedy
 |  |
 | ------- |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0189-rotate-array) |
 ## Bit Manipulation
 |  |
 | ------- |
