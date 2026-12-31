@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0202-happy-number) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0113-path-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -476,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0126-word-ladder-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 ## Geometry
 |  |
 | ------- |
@@ -496,4 +500,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
