@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0097-interleaving-string) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 ## Trie
 |  |
 | ------- |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 ## Backtracking
 |  |
 | ------- |
@@ -265,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
 ## Bit Manipulation
 |  |
 | ------- |
