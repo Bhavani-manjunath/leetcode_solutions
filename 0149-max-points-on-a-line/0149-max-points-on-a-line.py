@@ -6,11 +6,11 @@ class Solution(object):
             while b:
                 a, b = b, a % b
             return abs(a)
-
+            
         n = len(points)
         if n <= 2:
             return n
-        
+            
         max_points = 1
         
         for i in range(n):
