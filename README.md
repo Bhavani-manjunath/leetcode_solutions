@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0202-happy-number) |
 ## Greedy
 |  |
 | ------- |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0166-fraction-to-recurring-decimal) |
+| [0202-happy-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0202-happy-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0202-happy-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -434,4 +437,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0149-max-points-on-a-line) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Bhavani-manjunath/leetcode_solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
